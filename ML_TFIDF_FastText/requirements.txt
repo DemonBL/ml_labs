@@ -1,0 +1,11 @@
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+gensim==4.4.0
+spacy==3.8.21
+umap-learn==0.6.0
+matplotlib==3.11.2
+seaborn==0.13.2
+jupyter
+# мовна модель spaCy: python -m spacy download en_core_web_sm
